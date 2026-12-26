@@ -599,6 +599,8 @@
             if (pic.includes("dist")) pic = pic.replace("dist", "");
 
             if (pic.includes("/profile/")) pic = pic.replace("/profile/", "profile/");
+            if (pic.includes("/profile")) pic = pic.replace("/profile", "profile/");
+
 
             document.getElementById('profile-image').src = pic;
             document.getElementById('photographer-name').textContent = PhotographerInfo.name;
