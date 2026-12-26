@@ -1,0 +1,41 @@
+[
+  {
+    "id": 88,
+    "name": "fofo.5402_14051005_021025261",
+    "media_type": "image",
+    "category": [
+      "زفاف"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": true,
+    "url": "/assets/images/fofo.5402_14051005_021025261.jpg",
+    "created_at": "2026-12-25 23:46:08.833880+00:00"
+  },
+  {
+    "id": 87,
+    "name": "fofo.5402_14051005_021024752",
+    "media_type": "image",
+    "category": [
+      "زفاف"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": false,
+    "url": "/assets/images/fofo.5402_14051005_021024752.jpg",
+    "created_at": "2026-12-25 23:45:56.456750+00:00"
+  },
+  {
+    "id": 86,
+    "name": "fofo.5402_14051005_021024271",
+    "media_type": "image",
+    "category": [
+      "زفاف"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": false,
+    "url": "/assets/images/fofo.5402_14051005_021024271.jpg",
+    "created_at": "2026-12-25 23:45:47.174414+00:00"
+  }
+]

@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+    <meta name="x-poe-datastore-behavior" content="local_only">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://code.jquery.com https://unpkg.com https://d3js.org https://threejs.org https://cdn.plot.ly https://stackpath.bootstrapcdn.com https://maps.googleapis.com https://cdn.tailwindcss.com https://ajax.googleapis.com https://kit.fontawesome.com https://cdn.datatables.net https://maxcdn.bootstrapcdn.com https://code.highcharts.com https://tako-static-assets-production.s3.amazonaws.com https://www.youtube.com https://fonts.googleapis.com https://fonts.gstatic.com https://pfst.cf2.poecdn.net https://puc.poecdn.net https://i.imgur.com https://wikimedia.org https://*.icons8.com https://*.giphy.com https://picsum.photos https://images.unsplash.com; frame-src 'self' https://www.youtube.com https://trytako.com; child-src 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests; block-all-mixed-content;">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080706">
+
+    <meta property="og:title" content="فداء خالد - معرض تصوير">
+    <meta property="og:description" content="مصورة محترفة متخصصة في التصوير الفوتوغرافي والفيديو. خبرة تزيد عن 5 سنوات في تصوير المناسبات والبورتريه والمنتجات.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://scontent.cdninstagram.com/v/t51.82787-19/958838358_18042263819906538_3627866248394847015_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GFa2Jjnq7e3lVxlAACczNLQhxVgybmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=BV6wJeLDA_QQ7kNvwGTLfbu&_nc_oc=AdqwVm45-hZGnpyO-66jOtX5_TUqqbAo1Pt_aKEe3sXjt_3mkaGQcVhvWp-w_wi-948&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=Zytod9FH8r2CspMLtv1eWQ&_nc_ss=7a789&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQVF4OHFr2v7_DW0vd43VU0H-DoM3fGu84B9qBdAzvasFw&oe=6B34AE9F">
+
+    <title>فداء خالد | استوديو ومعرض التصوير</title>
+
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('site_theme');
+                if (saved === 'light') {
+                    document.documentElement.classList.remove('dark');
+                } else {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/local-fonts.css">
+    <link rel="stylesheet" href="assets/css/output.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js"></script>
+</head>
+<body class="min-h-screen antialiased selection:bg-[#DABE7F] selection:text-[#1B130B]">
+
+    <!-- ==================== FLOATING CAPSULE HEADER ==================== -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 header-blur hero-transparent px-3 sm:px-6 pt-3">
+        <div class="max-w-7xl mx-auto header-floating-bar rounded-full px-4 sm:px-6 py-2.5 flex items-center justify-between gap-4">
+            <!-- Brand -->
+            <a href="#home" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full border border-[#DABE7F]/60 bg-[#DABE7F]/15 p-0.5 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+                    <img src="profile/logo.png" alt="شعار الاستوديو" class="w-full h-full object-contain rounded-full">
+                </div>
+                <span class="text-sm sm:text-base font-extrabold tracking-wide" id="header-logo-text">فداء خالد</span>
+            </a>
+
+            <!-- Desktop Capsule Nav -->
+            <nav class="hidden lg:flex items-center gap-1.5">
+                <a href="#home" class="nav-link active text-xs xl:text-sm">الرئيسية</a>
+                <a href="gallery.html" class="nav-link text-xs xl:text-sm">المعرض</a>
+                <a href="packages.html" class="nav-link text-xs xl:text-sm">الباقات</a>
+                <a href="#how-we-work" class="nav-link text-xs xl:text-sm">منهجيتنا</a>
+                <a href="#about" class="nav-link text-xs xl:text-sm">عن المصور</a>
+                <a href="#policies" class="nav-link text-xs xl:text-sm">الشروط</a>
+                <a href="#contact" class="nav-link text-xs xl:text-sm">تواصل</a>
+            </nav>
+
+            <!-- Controls -->
+            <div class="flex items-center gap-2">
+                <button type="button" data-theme-toggle class="theme-toggle-btn" title="تبديل المظهر (فاتح / داكن)" aria-label="تبديل المظهر">
+                    <i data-theme-icon class="fas fa-sun text-sm"></i>
+                </button>
+
+                <a href="packages.html" class="hidden sm:inline-flex btn-gold px-4 py-2 rounded-full text-xs items-center gap-2">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>احجز الآن</span>
+                </a>
+
+                <button id="mobile-menu-btn" class="lg:hidden theme-toggle-btn" aria-label="فتح القائمة">
+                    <i class="fas fa-bars text-sm"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Architectural Drawer -->
+    <div id="mobile-overlay" class="mobile-overlay"></div>
+    <div id="mobile-menu" class="mobile-menu flex flex-col justify-between">
+        <div>
+            <div class="flex justify-between items-center pb-5 mb-6 border-b border-[#DABE7F]/20">
+                <div class="flex items-center gap-2.5">
+                    <img src="profile/logo.png" alt="Logo" class="w-9 h-9 rounded-full border border-[#DABE7F]/40 p-0.5">
+                    <span class="text-lg font-extrabold text-gold-gradient">فهرس الموقع</span>
+                </div>
+                <button id="close-mobile-menu" class="theme-toggle-btn w-9 h-9" aria-label="إغلاق القائمة">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <nav class="flex flex-col gap-1.5">
+                <a href="#home" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>الرئيسية</span><span class="text-xs font-mono text-gold-accent">01</span>
+                </a>
+                <a href="gallery.html" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>المعرض</span><span class="text-xs font-mono text-gold-accent">02</span>
+                </a>
+                <a href="packages.html" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>الباقات</span><span class="text-xs font-mono text-gold-accent">03</span>
+                </a>
+                <a href="#how-we-work" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>منهجيتنا</span><span class="text-xs font-mono text-gold-accent">04</span>
+                </a>
+                <a href="#about" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>عن المصور</span><span class="text-xs font-mono text-gold-accent">05</span>
+                </a>
+                <a href="#policies" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>الشروط</span><span class="text-xs font-mono text-gold-accent">06</span>
+                </a>
+                <a href="#contact" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>تواصل</span><span class="text-xs font-mono text-gold-accent">07</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="pt-6 border-t border-[#DABE7F]/20 space-y-3">
+            <button type="button" data-theme-toggle class="w-full surface-soft rounded-xl px-4 py-3 flex items-center justify-between text-sm font-semibold text-theme-main">
+                <span class="flex items-center gap-2.5">
+                    <i data-theme-icon class="fas fa-sun text-gold-accent"></i>
+                    <span data-theme-label>الوضع الفاتح</span>
+                </span>
+                <span data-theme-badge class="text-xs px-2.5 py-0.5 rounded-full bg-[#DABE7F]/20 text-gold-accent font-bold">داكن</span>
+            </button>
+            <a href="packages.html" class="btn-gold w-full py-3 rounded-xl flex items-center justify-center gap-2 text-sm">
+                <i class="fas fa-gem"></i>
+                <span>اختر باقتك الآن</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ==================== FULL-BLEED CINEMATIC HERO ==================== -->
+    <section id="home" class="relative lg:min-h-screen w-full overflow-hidden flex flex-col lg:flex-row lg:items-end bg-[#080706]">
+        <!-- Background / Mobile Top Stage Carousel -->
+        <div class="relative w-full h-[54vh] min-h-[340px] max-h-[500px] lg:absolute lg:inset-0 lg:h-full lg:max-h-none z-0 carousel-container" id="hero-carousel">
+            <div class="carousel-track h-full" id="hero-carousel-track">
+                <!-- Fullscreen slides injected dynamically -->
+            </div>
+            <!-- Mobile Bottom Blend Scrim -->
+            <div class="lg:hidden absolute inset-0 bg-gradient-to-t from-[#080706] via-[#080706]/20 to-[#080706]/55 pointer-events-none"></div>
+        </div>
+
+        <!-- Desktop Cinematic Gradient Scrims -->
+        <div class="hidden lg:block absolute inset-0 z-10 bg-gradient-to-t from-[#080706] via-[#080706]/55 to-[#080706]/40 pointer-events-none"></div>
+        <div class="hidden lg:block absolute inset-0 z-10 bg-gradient-to-l from-[#080706]/80 via-transparent to-transparent pointer-events-none"></div>
+
+        <!-- Foreground Editorial Overlay -->
+        <div class="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-8 -mt-12 pb-10 lg:mt-0 lg:pt-32 lg:pb-16">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-end">
+
+                <!-- Editorial Headline & Actions (Bottom Right) -->
+                <div class="lg:col-span-7 space-y-4 sm:space-y-5 text-right">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#DABE7F]/15 backdrop-blur-md border border-[#ECC58A]/35 text-[#ECC58A] text-[11px] sm:text-xs font-bold animate-fade-in-up">
+                        <span class="w-2 h-2 rounded-full bg-[#ECC58A] animate-pulse"></span>
+                        <span>أستوديو التصوير الفاخر • إب، اليمن</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.2] text-[#FBF7F0] animate-fade-in-up stagger-1">
+                        عدسة توثّق
+                        <span class="block text-gold-gradient mt-1">أجمل فصول حياتك</span>
+                    </h1>
+
+                    <p id="hero-description" class="text-sm sm:text-base md:text-lg text-[#D8CFC2] max-w-xl leading-relaxed animate-fade-in-up stagger-2">
+                        نحول لحظاتك الثمينة إلى ذكريات فنية متكاملة بعدسة احترافية ولمسة إبداعية راقية.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-3 sm:gap-3.5 pt-2 animate-fade-in-up stagger-3">
+                        <a href="gallery.html" class="btn-gold px-7 py-3.5 rounded-full text-sm sm:text-base inline-flex items-center justify-center gap-2.5 w-full sm:w-auto">
+                            <i class="fas fa-images"></i>
+                            <span>دخول إلى المعرض</span>
+                        </a>
+                        <a href="packages.html" class="px-7 py-3.5 rounded-full text-sm sm:text-base font-bold border border-[#ECC58A]/50 text-[#FBF7F0] bg-black/35 backdrop-blur-md hover:bg-[#DABE7F]/20 transition-all inline-flex items-center justify-center gap-2.5 w-full sm:w-auto">
+                            <i class="fas fa-crown text-[#ECC58A]"></i>
+                            <span>استعراض الباقات</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Floating Slide Switcher Deck (Bottom Left) -->
+                <div class="lg:col-span-5 flex lg:justify-end animate-fade-in-up stagger-4">
+                    <div class="w-full lg:max-w-md rounded-2xl bg-black/60 backdrop-blur-xl border border-[#DABE7F]/30 p-3.5 sm:p-5 text-white shadow-2xl space-y-3 sm:space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-[11px] text-[#ECC58A] font-bold block">لقطة مميزة</span>
+                                <h3 id="hero-slide-title" class="text-base font-bold text-white truncate">أعمال مختارة</h3>
+                            </div>
+                            <span id="hero-slide-counter" class="px-3 py-1 rounded-full bg-[#DABE7F]/15 border border-[#DABE7F]/35 text-[#ECC58A] text-xs font-mono font-bold">
+                                01 / 05
+                            </span>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-4 pt-1 border-t border-white/10">
+                            <div class="flex items-center gap-1.5" id="hero-dots"></div>
+                            <div class="flex items-center gap-2">
+                                <button id="hero-prev" aria-label="السابق" class="w-9 h-9 rounded-full border border-[#DABE7F]/40 text-[#ECC58A] hover:bg-[#DABE7F] hover:text-[#1B130B] transition-all flex items-center justify-center">
+                                    <i class="fas fa-chevron-right text-xs"></i>
+                                </button>
+                                <button id="hero-next" aria-label="التالي" class="w-9 h-9 rounded-full border border-[#DABE7F]/40 text-[#ECC58A] hover:bg-[#DABE7F] hover:text-[#1B130B] transition-all flex items-center justify-center">
+                                    <i class="fas fa-chevron-left text-xs"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ASYMMETRIC BENTO PORTFOLIO PREVIEW ==================== -->
+    <section class="py-24 hero-bg relative">
+        <div class="hero-pattern"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
+
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+                <div>
+                    <div class="section-eyebrow mb-3">
+                        <i class="fas fa-camera-retro"></i>
+                        <span>مختارات من العدسة</span>
+                    </div>
+                    <h2 class="section-title text-3xl md:text-4xl font-extrabold">لمحة من معرض الأعمال</h2>
+                </div>
+                <a href="gallery.html" class="btn-gold-outline px-6 py-3 rounded-full text-sm inline-flex items-center gap-2 self-start md:self-auto">
+                    <span>تصفح الأرشيف الكامل</span>
+                    <i class="fas fa-arrow-left text-xs"></i>
+                </a>
+            </div>
+
+            <!-- Staggered Bento Mosaic -->
+            <div id="home-bento-gallery" class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5">
+                <!-- Populated dynamically from all_media.json -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== EDITORIAL ABOUT SPREAD ==================== -->
+    <section id="about" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+                <!-- Architectural Arch Portrait Frame -->
+                <div class="lg:col-span-5 flex justify-center reveal reveal-scale">
+                    <div class="relative w-72 sm:w-80 md:w-96">
+                        <!-- Offset Gold Wireframe Arch -->
+                        <div class="absolute top-5 -right-5 w-full h-full rounded-t-[190px] rounded-b-3xl border-2 border-[#DABE7F]/45 pointer-events-none"></div>
+
+                        <div class="relative rounded-t-[190px] rounded-b-3xl overflow-hidden border-2 border-[#DABE7F]/65 shadow-2xl aspect-[3/4] bg-[#14110D]">
+                            <img id="profile-image" src="profile/nnbr.jpeg" alt="المصورة" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-5 right-5 left-5 flex items-center justify-between text-white">
+                                <span class="text-xs font-bold px-3 py-1 rounded-full bg-[#DABE7F] text-[#1B130B]">خبرة +5 سنوات</span>
+                                <i class="fas fa-award text-[#ECC58A] text-xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Magazine Bio & Hairline Spec Table -->
+                <div class="lg:col-span-7 space-y-7 reveal" data-delay="120">
+                    <div>
+                        <div class="section-eyebrow mb-3">
+                            <i class="fas fa-feather-alt"></i>
+                            <span>قصة العدسة</span>
+                        </div>
+                        <h2 class="section-title text-3xl md:text-5xl font-extrabold mb-6" id="photographer-name">فداء خالد</h2>
+                    </div>
+
+                    <p class="text-theme-muted text-lg md:text-xl leading-relaxed font-medium" id="photographer-description"></p>
+
+                    <!-- Clean Hairline Divided Metadata Rows -->
+                    <div class="border-y border-[#DABE7F]/25 divide-y divide-[#DABE7F]/15">
+                        <div class="py-4 flex items-center justify-between gap-4">
+                            <span class="text-sm text-theme-subtle flex items-center gap-2.5">
+                                <i class="fas fa-map-marker-alt text-gold-accent"></i> مقر العمل
+                            </span>
+                            <span class="font-bold text-theme-main text-base" id="photographer-location"></span>
+                        </div>
+                        <div class="py-4 flex items-center justify-between gap-4">
+                            <span class="text-sm text-theme-subtle flex items-center gap-2.5">
+                                <i class="fas fa-envelope text-gold-accent"></i> البريد الإلكتروني
+                            </span>
+                            <span class="font-bold text-theme-main text-sm sm:text-base truncate" id="photographer-email"></span>
+                        </div>
+                        <div class="py-4 flex items-center justify-between gap-4">
+                            <span class="text-sm text-theme-subtle flex items-center gap-2.5">
+                                <i class="fas fa-film text-gold-accent"></i> التخصصات
+                            </span>
+                            <span class="font-bold text-gold-accent text-sm sm:text-base">الأفراح • المناسبات • البورتريه • المنتجات</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                        <div class="flex gap-3" id="social-links"></div>
+                        <a href="packages.html" class="btn-gold px-6 py-3 rounded-full text-sm inline-flex items-center gap-2">
+                            <span>استعراض باقات التصوير</span>
+                            <i class="fas fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STICKY SPLIT TIMELINE (HOW WE WORK) ==================== -->
+    <section id="how-we-work" class="py-24 hero-bg relative">
+        <div class="hero-pattern"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+                <!-- Sticky Right Column -->
+                <div class="lg:col-span-5 lg:sticky lg:top-28 space-y-6 reveal">
+                    <div class="section-eyebrow">
+                        <i class="fas fa-compass"></i>
+                        <span>منهجية العمل</span>
+                    </div>
+                    <h2 class="section-title text-3xl md:text-4xl font-extrabold mb-6">كيف نصنع ذكرياتك؟</h2>
+                    <p class="text-theme-muted leading-relaxed text-base md:text-lg">
+                        خمس خطوات مدروسة بعناية تبدأ من لحظة تواصلك معنا، وتنتهي بتسليم صورك وفيديوهاتك بأرقى إخراج وتفاصيل لا تُنسى.
+                    </p>
+                    <div class="pt-2">
+                        <a href="packages.html" class="btn-gold-outline px-6 py-3 rounded-full text-sm inline-flex items-center gap-2">
+                            <i class="fas fa-box-open"></i>
+                            <span>ابدأ باختيار الباقة</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Vertical Stacked Milestone Rows -->
+                <div id="steps-container" class="lg:col-span-7 surface-card rounded-[28px] overflow-hidden divide-y divide-[#DABE7F]/15">
+                    <!-- Steps injected dynamically -->
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== POLICIES SPLIT SECTION ==================== -->
+    <section id="policies" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+                <div class="lg:col-span-4 space-y-4 reveal">
+                    <div class="section-eyebrow">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>الوضوح والثقة</span>
+                    </div>
+                    <h2 class="section-title text-3xl md:text-4xl font-extrabold mb-6">الشروط والسياسات</h2>
+                    <p class="text-theme-muted text-sm md:text-base leading-relaxed">
+                        نلتزم بأعلى معايير الخصوصية وجودة التنفيذ. اطّلع على بنود الحجز والملكية والتعديلات قبل تأكيد موعدك.
+                    </p>
+                </div>
+
+                <div id="policies-accordion" class="lg:col-span-8">
+                    <!-- Policies injected dynamically -->
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT ATELIER INVITATION ==================== -->
+    <section id="contact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="reveal relative overflow-hidden rounded-[32px] border border-[#DABE7F]/35 bg-gradient-to-br from-[#17120D] via-[#241A11] to-[#3B2817] text-white p-8 sm:p-12 lg:p-14 shadow-2xl">
+                <div class="absolute -left-24 -top-24 w-80 h-80 rounded-full bg-[#ECC58A]/15 blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-6 space-y-4">
+                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-[#DABE7F]/20 text-[#ECC58A] border border-[#DABE7F]/35">
+                            <i class="fas fa-headset"></i> تواصل مباشر
+                        </span>
+                        <h2 class="text-3xl md:text-4xl font-extrabold text-[#FBF7F0]">جاهزون لتوثيق مناسبتك القادمة</h2>
+                        <p class="text-[#D8CFC2] text-sm md:text-base">
+                            تواصل معنا الآن للاستفسار عن المواعيد المتاحة، الباقات المخصصة، أو تنسيق جلسة تصوير خاصة.
+                        </p>
+                        <div class="pt-2">
+                            <a id="quick-contact-btn" href="#" target="_blank" class="btn-whatsapp inline-flex items-center gap-3 px-7 py-3.5 rounded-full font-bold text-sm md:text-base shadow-xl">
+                                <i class="fab fa-whatsapp text-xl"></i>
+                                <span>تواصل فوري عبر واتساب</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-3.5">
+                        <a id="contact-phone" href="#" target="_blank" class="rounded-2xl bg-white/5 hover:bg-white/10 border border-[#DABE7F]/25 p-4 flex items-center gap-4 transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-[#DABE7F]/20 text-[#ECC58A] flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-xs text-white/60 block">اتصال هاتفي</span>
+                                <span id="contact-phone-number" class="font-bold text-sm font-mono dir-ltr text-white"></span>
+                            </div>
+                        </a>
+
+                        <a id="contact-whatsapp" href="#" target="_blank" class="rounded-2xl bg-white/5 hover:bg-white/10 border border-emerald-400/25 p-4 flex items-center gap-4 transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0">
+                                <i class="fab fa-whatsapp text-xl"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-xs text-white/60 block">واتساب</span>
+                                <span id="contact-whatsapp-number" class="font-bold text-sm font-mono dir-ltr text-white"></span>
+                            </div>
+                        </a>
+
+                        <a id="contact-email-link" href="#" class="rounded-2xl bg-white/5 hover:bg-white/10 border border-[#DABE7F]/25 p-4 flex items-center gap-4 transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-[#DABE7F]/20 text-[#ECC58A] flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-xs text-white/60 block">البريد الإلكتروني</span>
+                                <span id="contact-email-text" class="font-bold text-sm truncate block text-white"></span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="py-10 border-t border-[#DABE7F]/20 surface-elevated">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <p class="text-theme-muted text-sm">
+                    © <span id="footer-year"></span> <span id="footer-name" class="font-bold text-theme-main"></span>. جميع الحقوق محفوظة.
+                </p>
+
+                <div class="flex gap-3" id="footer-social"></div>
+
+                <p onclick="window.open('tel:+967772024038','_blank')" class="text-sm font-bold cursor-pointer text-gold-accent hover:underline">
+                    م / ابراهيم الجداوي
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+        function generateWhatsAppURL(phone, message) {
+            const cleanPhone = phone.replace(/[^0-9]/g, '');
+            return `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
+        }
+
+        function format_number(num) {
+            return num.replace(/\D/g, '').match(/.{1,3}/g).join('-') + "+";
+        }
+
+        // ========== HERO FULL-BLEED CAROUSEL & BENTO MOSAIC ==========
+        let heroCurrentSlide = 0;
+        let heroSlidesData = [];
+        const heroTrack = document.getElementById('hero-carousel-track');
+        const heroDotsContainer = document.getElementById('hero-dots');
+        const heroCounter = document.getElementById('hero-slide-counter');
+        const heroSlideTitle = document.getElementById('hero-slide-title');
+
+        async function initMediaSections() {
+            const Media = await fetchData("all_media", "images");
+            if (!Media) return;
+
+            const normalized = Media.map(item => ({
+                ...item,
+                url: item.url && item.url.includes("/assets/") ? item.url.replace("/assets/", "assets/") : item.url
+            }));
+
+            const featuredMedia = normalized.filter(item => item.special).slice(0, 5);
+            heroSlidesData = featuredMedia.length ? featuredMedia : normalized.slice(0, 5);
+
+            heroSlidesData.forEach((item, index) => {
+                const slide = document.createElement('div');
+                slide.className = 'carousel-slide h-full w-full relative';
+                slide.innerHTML = `<img src="${item.url}" alt="${item.name}" class="w-full h-full object-cover object-[center_20%]">`;
+                heroTrack.appendChild(slide);
+
+                const dot = document.createElement('button');
+                dot.setAttribute('aria-label', `شريحة ${index + 1}`);
+                dot.className = `h-1.5 rounded-full transition-all duration-300 ${index === 0 ? 'bg-[#ECC58A] w-7' : 'bg-white/40 w-2 hover:bg-white/75'}`;
+                dot.addEventListener('click', () => goToHeroSlide(index));
+                heroDotsContainer.appendChild(dot);
+            });
+
+            updateSlideMeta();
+
+            // Populate Asymmetric Bento Mosaic (6 items)
+            const bento = document.getElementById('home-bento-gallery');
+            const previewItems = normalized.filter(i => i.media_type !== 'video').slice(0, 5);
+            if (bento && previewItems.length) {
+                const tiles = previewItems.map((item, idx) => {
+                    const spanClass = idx === 0
+                        ? 'col-span-2 row-span-2 aspect-square md:aspect-auto md:h-full min-h-[280px]'
+                        : 'aspect-[4/3] sm:aspect-square';
+                    return `
+                        <a href="gallery.html" class="media-item group relative ${spanClass} reveal" data-delay="${idx * 70}">
+                            <img src="${item.url}" alt="${item.name}" class="w-full h-full object-cover">
+                            <div class="media-overlay flex flex-col justify-end p-4">
+                                <span class="text-[11px] font-bold text-[#ECC58A]">${(item.category || []).join(' • ')}</span>
+                                <h3 class="text-white font-bold text-sm sm:text-base">${item.name}</h3>
+                            </div>
+                        </a>
+                    `;
+                }).join('');
+
+                const portalCard = `
+                    <a href="gallery.html" class="surface-card rounded-[18px] p-5 flex flex-col items-center justify-center text-center gap-3 border border-[#DABE7F]/40 hover:border-[#ECC58A] group reveal" data-delay="350">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-[#ECC58A] to-[#805737] text-[#1B130B] flex items-center justify-center group-hover:scale-110 transition-transform">
+                            <i class="fas fa-arrow-left"></i>
+                        </div>
+                        <div>
+                            <span class="block font-extrabold text-theme-main text-sm sm:text-base">كل الأعمال</span>
+                            <span class="block text-xs text-gold-accent mt-0.5">+${normalized.length} عمل مميز</span>
+                        </div>
+                    </a>
+                `;
+
+                bento.innerHTML = tiles + portalCard;
+                observeReveals(bento);
+            }
+        }
+
+        function updateSlideMeta() {
+            if (!heroSlidesData.length) return;
+            const currentItem = heroSlidesData[heroCurrentSlide];
+            const current = String(heroCurrentSlide + 1).padStart(2, '0');
+            const total = String(heroSlidesData.length).padStart(2, '0');
+            if (heroCounter) heroCounter.textContent = `${current} / ${total}`;
+            if (heroSlideTitle && currentItem) {
+                const cat = (currentItem.category || []).join(' • ');
+                heroSlideTitle.textContent = cat ? `${cat} — ${currentItem.name}` : currentItem.name;
+            }
+        }
+
+        function goToHeroSlide(index) {
+            const slides = heroTrack.querySelectorAll('.carousel-slide');
+            if (!slides.length) return;
+            heroCurrentSlide = index;
+            if (heroCurrentSlide >= slides.length) heroCurrentSlide = 0;
+            if (heroCurrentSlide < 0) heroCurrentSlide = slides.length - 1;
+
+            heroTrack.style.transform = `translateX(${heroCurrentSlide * 100}%)`;
+
+            const dots = heroDotsContainer.querySelectorAll('button');
+            dots.forEach((dot, i) => {
+                dot.className = i === heroCurrentSlide
+                    ? 'h-1.5 w-7 rounded-full bg-[#ECC58A] transition-all duration-300'
+                    : 'h-1.5 w-2 rounded-full bg-white/40 hover:bg-white/75 transition-all duration-300';
+            });
+
+            updateSlideMeta();
+        }
+
+        document.getElementById('hero-prev').addEventListener('click', () => goToHeroSlide(heroCurrentSlide - 1));
+        document.getElementById('hero-next').addEventListener('click', () => goToHeroSlide(heroCurrentSlide + 1));
+        setInterval(() => goToHeroSlide(heroCurrentSlide + 1), 5500);
+
+        let heroTouchStartX = 0;
+        heroTrack.addEventListener('touchstart', (e) => {
+            heroTouchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        heroTrack.addEventListener('touchend', (e) => {
+            const heroTouchEndX = e.changedTouches[0].screenX;
+            if (heroTouchStartX - heroTouchEndX > 50) goToHeroSlide(heroCurrentSlide + 1);
+            else if (heroTouchEndX - heroTouchStartX > 50) goToHeroSlide(heroCurrentSlide - 1);
+        });
+
+        // ========== HOW WE WORK (STACKED ARCHITECTURAL TIMELINE) ==========
+        async function renderSteps() {
+            const HowWeWork = await fetchData("how_we_work");
+            if (!HowWeWork) return;
+            const container = document.getElementById('steps-container');
+
+            container.innerHTML = HowWeWork.map((step, index) => `
+                <div class="timeline-row p-6 sm:p-7 flex items-start gap-5 reveal" data-delay="${index * 80}">
+                    <div class="flex flex-col items-center gap-1 flex-shrink-0">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#ECC58A] via-[#DABE7F] to-[#805737] text-[#1B130B] flex items-center justify-center shadow-lg">
+                            <i class="fas ${step.icon} text-lg"></i>
+                        </div>
+                        <span class="text-[11px] font-mono font-extrabold text-gold-accent">0${index + 1}</span>
+                    </div>
+                    <div class="flex-1 pt-0.5">
+                        <h3 class="text-lg sm:text-xl font-extrabold text-theme-main mb-1.5">${step.title}</h3>
+                        <p class="text-theme-muted text-sm sm:text-base leading-relaxed">${step.description}</p>
+                    </div>
+                </div>
+            `).join('');
+
+            observeReveals(container);
+        }
+
+        // ========== ABOUT / PHOTOGRAPHER ==========
+        async function renderPhotographerInfo() {
+            const PhotographerInfo = await fetchData("photographer_info");
+            if (!PhotographerInfo) return;
+
+            let pic = PhotographerInfo.profile_pic || "profile/nnbr.jpeg";
+            if (pic.includes("/media/")) pic = pic.replace("/media/", "/");
+            if (pic.includes("dist")) pic = pic.replace("dist", "");
+
+            if (pic.includes("/profile/")) pic = pic.replace("/profile/", "profile/");
+
+            document.getElementById('profile-image').src = pic;
+            document.getElementById('photographer-name').textContent = PhotographerInfo.name;
+            document.getElementById('photographer-description').textContent = PhotographerInfo.description;
+            document.getElementById('photographer-location').textContent = PhotographerInfo.location;
+            document.getElementById('photographer-email').textContent = PhotographerInfo.email;
+            document.getElementById('hero-description').textContent = PhotographerInfo.description;
+            document.getElementById('header-logo-text').textContent = PhotographerInfo.name;
+            document.getElementById('footer-name').textContent = PhotographerInfo.name;
+
+            const socialContainer = document.getElementById('social-links');
+            const footerSocial = document.getElementById('footer-social');
+            socialContainer.innerHTML = '';
+            footerSocial.innerHTML = '';
+
+            const socialLinks = [
+                { platform: 'واتساب', url: `https://wa.me/${PhotographerInfo.whatsapp.replace(/[^0-9]/g, '')}`, icon: 'fab fa-whatsapp' },
+                { platform: 'إنستغرام', url: `https://instagram.com/${PhotographerInfo.instagram}`, icon: 'fab fa-instagram' },
+                { platform: 'فيسبوك', url: `https://facebook.com/${PhotographerInfo.facebook}`, icon: 'fab fa-facebook-f' },
+                { platform: 'بريد', url: `mailto:${PhotographerInfo.email}`, icon: 'fas fa-envelope' },
+                { platform: 'هاتف', url: `tel:${PhotographerInfo.phone}`, icon: 'fas fa-phone-alt' }
+            ];
+
+            socialLinks.forEach(link => {
+                const a = document.createElement('a');
+                a.href = link.url;
+                a.target = '_blank';
+                a.title = link.platform;
+                a.className = 'social-link';
+                a.innerHTML = `<i class="${link.icon}"></i>`;
+                socialContainer.appendChild(a);
+                footerSocial.appendChild(a.cloneNode(true));
+            });
+
+            const cleanPhone = PhotographerInfo.whatsapp.replace(/[^0-9]/g, '');
+            document.getElementById('contact-phone').href = `tel:${cleanPhone}`;
+            document.getElementById('contact-phone-number').textContent = format_number(PhotographerInfo.whatsapp);
+            document.getElementById('contact-whatsapp').href = `https://wa.me/${cleanPhone}`;
+            document.getElementById('contact-whatsapp-number').textContent = format_number(PhotographerInfo.whatsapp);
+            document.getElementById('contact-email-link').href = `mailto:${PhotographerInfo.email}`;
+            document.getElementById('contact-email-text').textContent = PhotographerInfo.email;
+            document.getElementById('quick-contact-btn').href = generateWhatsAppURL(PhotographerInfo.whatsapp, `مرحبا ${PhotographerInfo.name}، أود الاستفسار عن خدمات التصوير.`);
+        }
+
+        // ========== POLICIES ==========
+        async function renderPolicies() {
+            const Policies = await fetchData("policies");
+            if (!Policies) return;
+            const container = document.getElementById('policies-accordion');
+
+            container.innerHTML = Policies.map((policy, index) => `
+                <div class="accordion-item reveal ${index === 0 ? 'active' : ''}" data-delay="${index * 70}">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <div class="flex items-center gap-4">
+                            <span class="text-xs font-mono font-extrabold text-gold-accent">0${index + 1}</span>
+                            <h3 class="font-bold text-base md:text-lg text-theme-main">${policy.title}</h3>
+                        </div>
+                        <i class="fas fa-chevron-down accordion-icon text-theme-muted transition-transform duration-300"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-9 pb-5 pt-1 text-theme-muted leading-relaxed text-sm md:text-base">
+                            ${policy.content}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            observeReveals(container);
+        }
+
+        function toggleAccordion(header) {
+            header.parentElement.classList.toggle('active');
+        }
+
+        // ========== INITIALIZE ==========
+        document.addEventListener('DOMContentLoaded', async () => {
+            await Promise.all([
+                initMediaSections(),
+                renderSteps(),
+                renderPhotographerInfo(),
+                renderPolicies()
+            ]);
+            observeReveals(document);
+        });
+    </script>
+</body>
+</html>

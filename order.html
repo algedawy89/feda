@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+    <meta name="x-poe-datastore-behavior" content="local_only">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080706">
+
+    <meta property="og:title" content="فداء خالد - تأكيد وحجز الباقة">
+    <meta property="og:description" content="أكمل تفاصيل مناسبتك وأرسل طلب الحجز مباشرة عبر واتساب أو رسالة نصية.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="profile/nnbr.jpeg">
+
+    <title>حجز الباقة | فداء خالد</title>
+
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('site_theme');
+                if (saved === 'light') {
+                    document.documentElement.classList.remove('dark');
+                } else {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    <link rel="stylesheet" href="assets/css/local-fonts.css">
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/output2.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/package.css">
+    <script src="assets/js/main.js"></script>
+</head>
+<body class="min-h-screen antialiased selection:bg-[#DABE7F] selection:text-[#1B130B]">
+
+    <!-- Loader -->
+    <div id="loader" class="site-loader">
+        <div class="loader">
+            <div class="loader_cube loader_cube--color"></div>
+            <div class="loader_cube loader_cube--glowing"></div>
+        </div>
+        <p class="text-sm font-bold text-gold-accent tracking-wide">جاري تجهيز صفحة الحجز...</p>
+    </div>
+
+    <!-- ==================== FLOATING CAPSULE HEADER ==================== -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 header-blur px-3 sm:px-6 pt-3">
+        <div class="max-w-7xl mx-auto header-floating-bar rounded-full px-4 sm:px-6 py-2.5 flex items-center justify-between gap-4">
+            <a href="index.html#home" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full border border-[#DABE7F]/60 bg-[#DABE7F]/15 p-0.5 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+                    <img src="profile/logo.png" alt="شعار الاستوديو" class="w-full h-full object-contain rounded-full">
+                </div>
+                <span class="text-sm sm:text-base font-extrabold tracking-wide text-theme-main" id="header-logo-text">فداء خالد</span>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-1.5">
+                <a href="index.html#home" class="nav-link text-xs xl:text-sm">الرئيسية</a>
+                <a href="gallery.html" class="nav-link text-xs xl:text-sm">المعرض</a>
+                <a href="packages.html" class="nav-link active text-xs xl:text-sm">الباقات</a>
+                <a href="index.html#how-we-work" class="nav-link text-xs xl:text-sm">منهجيتنا</a>
+                <a href="index.html#about" class="nav-link text-xs xl:text-sm">عن المصور</a>
+                <a href="index.html#policies" class="nav-link text-xs xl:text-sm">الشروط</a>
+                <a href="index.html#contact" class="nav-link text-xs xl:text-sm">تواصل</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <button type="button" data-theme-toggle class="theme-toggle-btn" title="تبديل المظهر (فاتح / داكن)" aria-label="تبديل المظهر">
+                    <i data-theme-icon class="fas fa-sun text-sm"></i>
+                </button>
+
+                <a href="packages.html" class="hidden sm:inline-flex btn-gold-outline px-4 py-2 rounded-full text-xs items-center gap-2">
+                    <i class="fas fa-arrow-right"></i>
+                    <span>تغيير الباقة</span>
+                </a>
+
+                <button id="mobile-menu-btn" class="lg:hidden theme-toggle-btn" aria-label="فتح القائمة">
+                    <i class="fas fa-bars text-sm"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Architectural Drawer -->
+    <div id="mobile-overlay" class="mobile-overlay"></div>
+    <div id="mobile-menu" class="mobile-menu flex flex-col justify-between">
+        <div>
+            <div class="flex justify-between items-center pb-5 mb-6 border-b border-[#DABE7F]/20">
+                <div class="flex items-center gap-2.5">
+                    <img src="profile/logo.png" alt="Logo" class="w-9 h-9 rounded-full border border-[#DABE7F]/40 p-0.5">
+                    <span class="text-lg font-extrabold text-gold-gradient">فهرس الموقع</span>
+                </div>
+                <button id="close-mobile-menu" class="theme-toggle-btn w-9 h-9" aria-label="إغلاق القائمة">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <nav class="flex flex-col gap-1.5">
+                <a href="index.html#home" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>الرئيسية</span><span class="text-xs font-mono text-gold-accent">01</span>
+                </a>
+                <a href="gallery.html" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>المعرض</span><span class="text-xs font-mono text-gold-accent">02</span>
+                </a>
+                <a href="packages.html" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl bg-[#DABE7F]/15 text-gold-accent font-bold">
+                    <span>الباقات</span><span class="text-xs font-mono">03</span>
+                </a>
+                <a href="index.html#how-we-work" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>منهجيتنا</span><span class="text-xs font-mono text-gold-accent">04</span>
+                </a>
+                <a href="index.html#about" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>عن المصور</span><span class="text-xs font-mono text-gold-accent">05</span>
+                </a>
+                <a href="index.html#policies" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>الشروط</span><span class="text-xs font-mono text-gold-accent">06</span>
+                </a>
+                <a href="index.html#contact" class="mobile-nav-link flex items-center justify-between px-3 py-3 rounded-xl hover:bg-[#DABE7F]/10 text-theme-main font-semibold">
+                    <span>تواصل</span><span class="text-xs font-mono text-gold-accent">07</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="pt-6 border-t border-[#DABE7F]/20">
+            <button type="button" data-theme-toggle class="w-full surface-soft rounded-xl px-4 py-3 flex items-center justify-between text-sm font-semibold text-theme-main">
+                <span class="flex items-center gap-2.5">
+                    <i data-theme-icon class="fas fa-sun text-gold-accent"></i>
+                    <span data-theme-label>الوضع الفاتح</span>
+                </span>
+                <span data-theme-badge class="text-xs px-2.5 py-0.5 rounded-full bg-[#DABE7F]/20 text-gold-accent font-bold">داكن</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== CONCIERGE BOOKING CONSOLE ==================== -->
+    <main class="hero-bg pt-28 pb-24 min-h-screen relative">
+        <div class="hero-pattern"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 space-y-8">
+
+            <!-- Stepped Progress Header -->
+            <div class="surface-card rounded-3xl p-5 sm:p-6 flex flex-col md:flex-row items-center justify-between gap-4 animate-fade-in-up">
+                <div>
+                    <span class="text-xs font-bold text-gold-accent block">منصة الحجز السريع</span>
+                    <h1 class="text-2xl sm:text-3xl font-extrabold text-theme-main mt-0.5">تأكيد تفاصيل المناسبة</h1>
+                </div>
+
+                <div class="flex items-center gap-2 sm:gap-4 text-xs sm:text-sm">
+                    <a href="packages.html" class="flex items-center gap-2 text-theme-muted hover:text-gold-accent transition-colors">
+                        <span class="w-7 h-7 rounded-full bg-[#DABE7F]/20 border border-[#DABE7F]/50 text-gold-accent flex items-center justify-center font-bold">
+                            <i class="fas fa-check text-[10px]"></i>
+                        </span>
+                        <span class="font-semibold">اختيار الباقة</span>
+                    </a>
+                    <span class="w-6 h-px bg-[#DABE7F]/40"></span>
+                    <div class="flex items-center gap-2">
+                        <span class="w-7 h-7 rounded-full bg-gradient-to-br from-[#ECC58A] to-[#805737] text-[#1B130B] flex items-center justify-center font-extrabold">2</span>
+                        <span class="font-extrabold text-theme-main">التفاصيل والدفع</span>
+                    </div>
+                    <span class="w-6 h-px bg-[#DABE7F]/30"></span>
+                    <div class="flex items-center gap-2 text-theme-subtle">
+                        <span class="w-7 h-7 rounded-full surface-soft flex items-center justify-center font-bold">3</span>
+                        <span class="hidden sm:inline font-semibold">الإرسال</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fallback if no package selected -->
+            <div id="no-package-state" class="hidden max-w-lg mx-auto surface-card rounded-3xl p-8 text-center space-y-5">
+                <div class="w-16 h-16 rounded-2xl bg-[#DABE7F]/15 border border-[#DABE7F]/35 flex items-center justify-center mx-auto text-gold-accent">
+                    <i class="fas fa-box-open text-3xl"></i>
+                </div>
+                <h2 class="text-2xl font-extrabold text-theme-main">لم يتم اختيار باقة بعد</h2>
+                <p class="text-theme-muted text-sm">يرجى استعراض باقات التصوير المتوفرة واختيار الباقة المناسبة للمتابعة.</p>
+                <a href="packages.html" class="btn-gold inline-flex items-center gap-2 px-7 py-3 rounded-full text-sm">
+                    <i class="fas fa-arrow-right"></i>
+                    <span>الذهاب إلى الباقات</span>
+                </a>
+            </div>
+
+            <!-- Main Two-Column Console -->
+            <div id="container" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+                <!-- Form Console (7 columns on desktop) -->
+                <section id="order-modal-content" class="lg:col-span-7 space-y-6 animate-fade-in-up stagger-1">
+                    <!-- Section 1: Event Details -->
+                    <div class="surface-card rounded-[26px] p-6 sm:p-8 space-y-6">
+                        <div class="flex items-center justify-between border-b border-[#DABE7F]/15 pb-4">
+                            <div class="flex items-center gap-3">
+                                <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-[#ECC58A] to-[#805737] text-[#1B130B] text-xs font-extrabold flex items-center justify-center">01</span>
+                                <h2 class="text-lg sm:text-xl font-extrabold text-theme-main">بيانات الزمان والمكان</h2>
+                            </div>
+                            <span class="text-xs text-red-400 font-semibold">* مطلوب</span>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Location -->
+                            <div id="order-location-div">
+                                <label for="order-location" class="block text-sm font-bold text-theme-muted mb-2">موقع المناسبة</label>
+                                <div class="relative">
+                                    <i class="fas fa-map-marker-alt absolute right-3.5 top-1/2 -translate-y-1/2 text-gold-accent"></i>
+                                    <input type="text" id="order-location" class="w-full surface-soft rounded-xl py-3 pr-10 pl-4 text-theme-main placeholder:text-theme-subtle focus:outline-none focus:border-[#DABE7F] transition-colors" placeholder="مثال: قاعة المراسيم">
+                                </div>
+                                <span id="order-location-error" class="hidden text-xs font-bold text-red-500 mt-1.5 block">يرجى تحديد الموقع</span>
+                            </div>
+
+                            <!-- Date -->
+                            <div id="order-date-div">
+                                <label for="order-date" class="block text-sm font-bold text-theme-muted mb-2">تاريخ المناسبة</label>
+                                <div class="relative">
+                                    <input type="date" id="order-date" class="w-full surface-soft rounded-xl py-3 px-4 text-theme-main focus:outline-none focus:border-[#DABE7F] transition-colors">
+                                </div>
+                                <span id="order-date-error" class="hidden text-xs font-bold text-red-500 mt-1.5 block">يرجى تحديد تاريخ المناسبة</span>
+                            </div>
+                        </div>
+
+                        <!-- Extra Hours Stepper -->
+                        <div class="surface-soft rounded-2xl p-4 border border-[#DABE7F]/25 space-y-3">
+                            <div class="flex items-center justify-between gap-3">
+                                <label for="clock_plus" class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="clock_plus" onchange="changeColck(this)" id="clock_plus" class="w-5 h-5 accent-[#DABE7F] rounded cursor-pointer">
+                                    <div>
+                                        <span class="block text-sm font-bold text-theme-main">تمديد ساعات تصوير إضافية</span>
+                                        <span class="block text-xs text-theme-muted">تكلفة الساعة الإضافية 10,000 ريال</span>
+                                    </div>
+                                </label>
+                                <span class="px-2.5 py-1 rounded-full bg-[#DABE7F]/15 text-gold-accent text-xs font-bold">+10,000 / ساعة</span>
+                            </div>
+
+                            <div id="clock_number_div" class="hidden pt-3 border-t border-[#DABE7F]/15 flex items-center justify-between gap-3">
+                                <label for="clock_number" class="text-sm font-bold text-theme-muted">عدد الساعات الإضافية:</label>
+                                <div class="flex items-center gap-2">
+                                    <button type="button" onclick="stepHours(-1)" class="w-9 h-9 rounded-xl surface-elevated border border-[#DABE7F]/30 text-gold-accent hover:bg-[#DABE7F] hover:text-[#1B130B] font-bold transition-colors">-</button>
+                                    <input type="number" id="clock_number" name="clock_number" min="1" max="24" value="1" oninput="updatePriceSummary()" class="w-16 surface-elevated border border-[#DABE7F]/30 rounded-xl py-1.5 px-2 text-center font-bold text-theme-main focus:outline-none focus:border-[#DABE7F]">
+                                    <button type="button" onclick="stepHours(1)" class="w-9 h-9 rounded-xl surface-elevated border border-[#DABE7F]/30 text-gold-accent hover:bg-[#DABE7F] hover:text-[#1B130B] font-bold transition-colors">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Notes -->
+                        <div>
+                            <label for="order-notes" class="block text-sm font-bold text-theme-muted mb-2">ملاحظات إضافية (اختياري)</label>
+                            <textarea id="order-notes" rows="3" class="w-full surface-soft rounded-xl py-3 px-4 text-theme-main placeholder:text-theme-subtle focus:outline-none focus:border-[#DABE7F] transition-colors resize-none" placeholder="أي تفاصيل أخرى مثل وقت البدء أو طلبات خاصة..."></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Section 2: Payment Wallet -->
+                    <div class="surface-card rounded-[26px] p-6 sm:p-8 space-y-5">
+                        <div class="flex items-center justify-between border-b border-[#DABE7F]/15 pb-4">
+                            <div class="flex items-center gap-3">
+                                <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-[#ECC58A] to-[#805737] text-[#1B130B] text-xs font-extrabold flex items-center justify-center">02</span>
+                                <h2 class="text-lg sm:text-xl font-extrabold text-theme-main">محفظة تحويل العربون</h2>
+                            </div>
+                            <span class="text-xs text-gold-accent font-semibold">50% لتأكيد الحجز</span>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3 p-1.5 surface-soft rounded-2xl">
+                            <button type="button" onclick="setPaymentMethod('kurimi')" id="btn-kurimi" class="py-3 px-4 rounded-xl text-sm font-bold transition-all duration-300 flex items-center justify-center gap-2">
+                                <i class="fas fa-university"></i>
+                                <span>كريمي</span>
+                            </button>
+                            <button type="button" onclick="setPaymentMethod('jeeb')" id="btn-jeeb" class="py-3 px-4 rounded-xl text-sm font-bold transition-all duration-300 flex items-center justify-center gap-2">
+                                <i class="fas fa-wallet"></i>
+                                <span>جيب</span>
+                            </button>
+                        </div>
+
+                        <div id="accountmethod"></div>
+
+                        <div class="surface-soft rounded-2xl p-4 space-y-1.5 text-xs text-theme-muted">
+                            <p class="font-extrabold text-gold-accent flex items-center gap-2 mb-1">
+                                <i class="fas fa-info-circle"></i> ملاحظات عامة:
+                            </p>
+                            <p>• فترة تسليم الصور من شهر إلى شهرين (المستعجل خلال 10 أيام بزيادة 10,000 ريال).</p>
+                            <p>• تصوير منفرد لغير الصور الجماعية بزيادة 1,000 ريال.</p>
+                            <p>• يتم الاحتفاظ بنسخة من الصور لمدة 6 أشهر من تاريخ المناسبة.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Receipt / Invoice Summary Sidebar (5 columns on desktop) -->
+                <aside class="lg:col-span-5 lg:sticky lg:top-24 space-y-6 animate-fade-in-up stagger-2">
+                    <div class="surface-card rounded-[28px] overflow-hidden border border-[#DABE7F]/40">
+                        <!-- Receipt Header -->
+                        <div class="bg-gradient-to-l from-[#805737] via-[#5E3E25] to-[#1D140C] p-6 text-white border-b border-[#DABE7F]/30">
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span id="modal-package-type" class="px-3 py-1 rounded-full bg-[#DABE7F]/20 border border-[#ECC58A]/40 text-[#ECC58A] text-xs font-bold"></span>
+                                <span class="text-xs text-[#E5D7C3]/80 font-mono">ملخص الفاتورة</span>
+                            </div>
+                            <h2 id="modal-package-name" class="text-2xl font-extrabold text-[#FBF7F0]"></h2>
+                            <p id="modal-package-price" class="text-2xl font-black text-[#ECC58A] font-mono mt-1"></p>
+                        </div>
+
+                        <div class="p-6 space-y-5">
+                            <!-- Itemized Totals -->
+                            <div class="space-y-3 text-sm">
+                                <div class="flex items-center justify-between text-theme-muted">
+                                    <span>سعر الباقة</span>
+                                    <span id="summary-base-price" class="font-bold text-theme-main font-mono"></span>
+                                </div>
+                                <div id="summary-extra-hours-row" class="hidden flex items-center justify-between text-theme-muted">
+                                    <span>ساعات إضافية (<span id="summary-extra-hours-count">0</span>)</span>
+                                    <span id="summary-extra-hours-cost" class="font-bold text-gold-accent font-mono"></span>
+                                </div>
+                                <div class="border-t border-dashed border-[#DABE7F]/35 pt-3 flex items-center justify-between">
+                                    <span class="font-extrabold text-theme-main">الإجمالي الكلي</span>
+                                    <span id="summary-total-price" class="text-xl font-black text-gold-accent font-mono"></span>
+                                </div>
+                                <div class="surface-soft rounded-xl px-4 py-2.5 flex items-center justify-between text-xs">
+                                    <span class="text-theme-muted font-semibold">العربون المطلوب للحجز (50%)</span>
+                                    <span id="summary-deposit-price" class="font-extrabold text-gold-accent font-mono text-sm"></span>
+                                </div>
+                            </div>
+
+                            <!-- Included Features -->
+                            <div id="summary-features" class="border-t border-[#DABE7F]/15 pt-4 space-y-2.5 max-h-56 overflow-y-auto pl-1"></div>
+
+                            <!-- Send Actions -->
+                            <div class="pt-2 space-y-2.5">
+                                <button type="button" onclick="submitOrder('whats')" class="btn-whatsapp w-full font-bold py-3.5 px-5 rounded-xl flex items-center justify-center gap-2.5 shadow-lg">
+                                    <i class="fab fa-whatsapp text-xl"></i>
+                                    <span>إرسال الطلب عبر واتساب</span>
+                                </button>
+
+                                <div class="grid grid-cols-2 gap-2.5">
+                                    <button type="button" onclick="submitOrder('sms')" class="bg-sky-600 hover:bg-sky-500 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition-all text-sm">
+                                        <i class="fas fa-comment-dots"></i>
+                                        <span>إرسال SMS</span>
+                                    </button>
+                                    <button type="button" onclick="closeOrderModal()" class="btn-gold-outline font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 text-sm">
+                                        <i class="fas fa-times"></i>
+                                        <span>إلغاء</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="py-10 border-t border-[#DABE7F]/20 surface-elevated">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <p class="text-theme-muted text-sm">
+                    © <span id="footer-year"></span> <span id="footer-name" class="font-bold text-theme-main"></span>. جميع الحقوق محفوظة.
+                </p>
+
+                <div class="flex gap-3" id="footer-social"></div>
+
+                <p onclick="window.open('tel:+967772024038','_blank')" class="text-sm font-bold cursor-pointer text-gold-accent hover:underline">
+                    م / ابراهيم الجداوي
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+        function calculateDiscountedPrice(price, discountPercent) {
+            return price - (price * discountPercent / 100);
+        }
+
+        function generateWhatsAppURL(phone, message) {
+            const cleanPhone = phone.replace(/[^0-9]/g, '');
+            return `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
+        }
+
+        function generateSmsURL(phone, message) {
+            const cleanPhone = phone.replace(/[^0-9]/g, '');
+            return `sms:${cleanPhone}?body=${encodeURIComponent(message)}`;
+        }
+
+        function genline(length, char = "=") {
+            if (typeof length === 'string') length = length.length;
+            return char.repeat(length);
+        }
+
+        function stepHours(delta) {
+            const input = document.getElementById('clock_number');
+            const current = parseInt(input.value || '1', 10);
+            const next = Math.min(24, Math.max(1, current + delta));
+            input.value = next;
+            updatePriceSummary();
+        }
+
+        function changeColck(e) {
+            const numberDiv = document.getElementById('clock_number_div');
+            const numberInput = document.getElementById('clock_number');
+            if (e.checked) {
+                numberDiv.classList.remove('hidden');
+                numberInput.setAttribute("required", "true");
+                if (!numberInput.value || Number(numberInput.value) < 1) {
+                    numberInput.value = 1;
+                }
+            } else {
+                numberDiv.classList.add('hidden');
+                numberInput.removeAttribute("required");
+            }
+            updatePriceSummary();
+        }
+
+        let currentPackage = null;
+        let selectedPaymentMethod = 'kurimi';
+        let cachedPhotographer = null;
+
+        function updatePriceSummary() {
+            if (!currentPackage) return;
+            const basePrice = currentPackage.is_discount
+                ? calculateDiscountedPrice(currentPackage.price, currentPackage.discount_percent)
+                : currentPackage.price;
+
+            const clockPlus = document.getElementById('clock_plus').checked;
+            const extraHours = clockPlus ? Math.max(0, parseInt(document.getElementById('clock_number').value || '0', 10)) : 0;
+            const extraCost = extraHours * 10000;
+            const total = basePrice + extraCost;
+            const deposit = Math.round(total / 2);
+
+            document.getElementById('summary-base-price').textContent = `${basePrice.toLocaleString('ar-SA')} ${currentPackage.currency}`;
+            document.getElementById('summary-total-price').textContent = `${total.toLocaleString('ar-SA')} ${currentPackage.currency}`;
+            document.getElementById('summary-deposit-price').textContent = `${deposit.toLocaleString('ar-SA')} ${currentPackage.currency}`;
+
+            const extraRow = document.getElementById('summary-extra-hours-row');
+            if (clockPlus && extraHours > 0) {
+                extraRow.classList.remove('hidden');
+                document.getElementById('summary-extra-hours-count').textContent = extraHours;
+                document.getElementById('summary-extra-hours-cost').textContent = `+${extraCost.toLocaleString('ar-SA')} ${currentPackage.currency}`;
+            } else {
+                extraRow.classList.add('hidden');
+            }
+        }
+
+        function runderacount(account, container_method = "accountmethod", append = false) {
+            const container = document.getElementById(container_method);
+            if (!container || !account) return;
+
+            const isKurimi = account.wallet_name.includes("كريمي");
+            const logo = isKurimi ? "kur.png" : "jaib.png";
+            const accentColor = isKurimi ? "#9333ea" : "#dc2626";
+
+            const element = `
+                <div class="surface-soft rounded-2xl p-4 border border-[#DABE7F]/35 flex items-center gap-4">
+                    <div class="w-16 h-16 rounded-xl bg-white p-1.5 border border-[#DABE7F]/30 flex-shrink-0 flex items-center justify-center shadow-sm">
+                        <img src="assets/logo/${logo}" alt="${account.wallet_name}" class="w-full h-full object-contain">
+                    </div>
+
+                    <div class="flex-1 min-w-0">
+                        <div class="flex items-center justify-between gap-2 mb-1.5">
+                            <span class="text-sm font-extrabold text-theme-main">حساب ${account.wallet_name}</span>
+                            <span class="w-2.5 h-2.5 rounded-full" style="background:${accentColor}"></span>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-2 bg-[#DABE7F]/12 border border-[#DABE7F]/25 rounded-xl px-3 py-2 mb-1.5">
+                            <span class="font-mono font-extrabold text-base md:text-lg tracking-widest text-gold-accent dir-ltr">${account.account_number}</span>
+                            <button type="button" onclick="copyText('${account.account_number}', 'تم نسخ رقم حساب ${account.wallet_name}')" class="px-3 py-1 rounded-lg bg-[#DABE7F]/20 hover:bg-[#DABE7F] text-gold-accent hover:text-[#1B130B] text-xs font-bold transition-all flex items-center gap-1.5">
+                                <i class="fas fa-copy"></i>
+                                <span>نسخ</span>
+                            </button>
+                        </div>
+
+                        <p class="text-xs text-theme-muted truncate">
+                            <i class="fas fa-user-circle text-gold-accent ml-1"></i>
+                            الاسم: <span class="font-semibold text-theme-main">${account.account_name}</span>
+                        </p>
+                    </div>
+                </div>
+            `;
+
+            container.setAttribute("ac-name", account.wallet_name || "");
+            container.setAttribute("ac-number", account.account_number || "");
+            container.innerHTML = append ? (container.innerHTML + element) : element;
+        }
+
+        async function orderPackage(pkg) {
+            currentPackage = pkg;
+            if (!currentPackage) return;
+
+            document.getElementById('modal-package-name').textContent = currentPackage.title;
+            document.getElementById('modal-package-type').textContent = currentPackage.type.name;
+
+            const finalPrice = currentPackage.is_discount
+                ? calculateDiscountedPrice(currentPackage.price, currentPackage.discount_percent)
+                : currentPackage.price;
+            document.getElementById('modal-package-price').textContent = `${finalPrice.toLocaleString('ar-SA')} ${currentPackage.currency}`;
+
+            const featuresEl = document.getElementById('summary-features');
+            if (currentPackage.featuresGrid?.items?.length) {
+                featuresEl.innerHTML = currentPackage.featuresGrid.items.map(group => `
+                    <div class="text-xs space-y-1">
+                        <div class="font-extrabold text-gold-accent">${group.title}:</div>
+                        ${group.features.map(f => `
+                            <div class="flex items-start gap-2 text-theme-muted">
+                                <i class="fas fa-check text-[#DABE7F] text-[10px] mt-1"></i>
+                                <span>${f}</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                `).join('');
+            }
+
+            document.getElementById('order-location').value = '';
+            document.getElementById('order-date').value = '';
+            document.getElementById('order-notes').value = '';
+            document.getElementById('clock_plus').checked = false;
+            document.getElementById('clock_number').value = '1';
+            document.getElementById('clock_number_div').classList.add('hidden');
+
+            updatePriceSummary();
+            await setPaymentMethod('kurimi');
+        }
+
+        function setYears(years = 4) {
+            const dateInput = document.getElementById('order-date');
+            if (!dateInput) return;
+            const today = new Date();
+            const maxDate = new Date();
+            maxDate.setFullYear(today.getFullYear() + years);
+            const fmt = (date) => date.toISOString().split('T')[0];
+            dateInput.min = fmt(today);
+            dateInput.max = fmt(maxDate);
+        }
+
+        function performclick(url) {
+            const a = document.createElement("a");
+            a.target = "_blank";
+            a.href = url;
+            a.classList.add("hidden");
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+        }
+
+        function closeOrderModal() {
+            if (window.history.length > 1) {
+                window.history.back();
+            } else {
+                location.href = "packages.html";
+            }
+        }
+
+        async function setPaymentMethod(method) {
+            selectedPaymentMethod = method;
+            const key = method === "kurimi" ? "كريمي" : "جيب";
+            const photographer = cachedPhotographer || await fetchData("photographer_info");
+            if (!photographer) return;
+
+            const account = photographer.payments_accounts.filter(ac => ac.wallet_name === key).pop();
+            const btnKurimi = document.getElementById('btn-kurimi');
+            const btnJeeb = document.getElementById('btn-jeeb');
+
+            runderacount(account, "accountmethod");
+
+            if (method === 'kurimi') {
+                btnKurimi.className = 'py-3 px-4 rounded-xl text-sm font-bold transition-all duration-300 flex items-center justify-center gap-2 btn-gold shadow-md';
+                btnJeeb.className = 'py-3 px-4 rounded-xl text-sm font-bold transition-all duration-300 flex items-center justify-center gap-2 text-theme-muted hover:text-theme-main';
+            } else {
+                btnJeeb.className = 'py-3 px-4 rounded-xl text-sm font-bold transition-all duration-300 flex items-center justify-center gap-2 bg-red-600 text-white shadow-md';
+                btnKurimi.className = 'py-3 px-4 rounded-xl text-sm font-bold transition-all duration-300 flex items-center justify-center gap-2 text-theme-muted hover:text-theme-main';
+            }
+        }
+
+        async function submitOrder(method) {
+            document.getElementById("order-location-error").classList.add("hidden");
+            document.getElementById("order-date-error").classList.add("hidden");
+
+            if (!currentPackage) return;
+
+            const PhotographerInfo = cachedPhotographer || await fetchData("photographer_info");
+            if (!PhotographerInfo) return;
+
+            const clock_plus = document.getElementById("clock_plus").checked;
+            const clock_number = Math.max(1, parseInt(document.getElementById("clock_number").value || "1", 10));
+            const location = document.getElementById('order-location').value.trim();
+            const date = document.getElementById('order-date').value;
+            const notes = document.getElementById('order-notes').value.trim();
+            const container = document.getElementById("accountmethod");
+
+            const acName = container.getAttribute("ac-name");
+            const acNumber = container.getAttribute("ac-number");
+
+            const validationErrors = [];
+            if (!location) validationErrors.push("location");
+            if (!date) validationErrors.push("date");
+
+            if (validationErrors.length > 0) {
+                validationErrors.forEach((error, idx) => {
+                    document.getElementById(`order-${error}-error`).classList.remove("hidden");
+                    if (idx === 0) {
+                        document.getElementById(`order-${error}-div`).scrollIntoView({ behavior: "smooth", block: "center" });
+                    }
+                });
+                showToast("يرجى إكمال موقع وتاريخ المناسبة", "fa-exclamation-triangle");
+                return;
+            }
+
+            const finalPrice = currentPackage.is_discount
+                ? calculateDiscountedPrice(currentPackage.price, currentPackage.discount_percent)
+                : currentPackage.price;
+
+            const type_package = currentPackage.type.name;
+            const paymentText = selectedPaymentMethod === 'kurimi' ? 'كريمي' : 'جيب';
+
+            const message = `مرحبا ${PhotographerInfo.name}
+${genline(29)}
+أرغب بطلب: (${currentPackage.title})
+فئة: (${type_package})
+${clock_plus ? `ساعات اضافية: ${clock_number} ساعة` : ""}
+${clock_plus ? `سعر الساعات الاضافية: ${(clock_number * 10000)} ${currentPackage.currency}` : ""}
+${currentPackage.is_discount ? `يوجد خصم في الباقة بمقدار ${currentPackage.discount_percent}%` : ""}
+السعر: ${finalPrice} ${currentPackage.currency}
+${clock_plus ? `الاجمالي: ${finalPrice + (clock_number * 10000)} ${currentPackage.currency}` : ""}
+${genline(29)}
+طريقة الدفع: ${paymentText}
+لرقم حسابك: ${acNumber}
+محفظة: ${acName}
+${genline(29)}
+الموقع: ${location}
+التاريخ: ${date}
+${notes ? `ملاحظات: ${notes}` : ''}
+${genline(29)}
+مميزات الباقة:
+${currentPackage.featuresGrid.items.map(f => {
+    return `${genline("مميزات الباقة:".length)}
+*(${f.title})*:
+${f.features.map(fe => ` - ${fe}`).join("\n")}`;
+}).join('\n\n')}`;
+
+            copyText(acNumber, `تم نسخ رقم الحساب (${acNumber}) — جاري فتح التطبيق`);
+
+            if (method === "whats") {
+                const url = generateWhatsAppURL(PhotographerInfo.whatsapp, message);
+                setTimeout(() => performclick(url), 450);
+            } else if (method === "sms") {
+                const url = generateSmsURL(PhotographerInfo.phone.slice(3), message);
+                setTimeout(() => performclick(url), 450);
+            }
+        }
+
+        // ========== INITIALIZE ==========
+        document.addEventListener('DOMContentLoaded', async () => {
+            const [Packages, PhotographerInfo] = await Promise.all([
+                fetchData("packages_v2"),
+                fetchData("photographer_info")
+            ]);
+
+            cachedPhotographer = PhotographerInfo;
+
+            if (PhotographerInfo) {
+                document.getElementById('header-logo-text').textContent = PhotographerInfo.name;
+                document.getElementById('footer-name').textContent = PhotographerInfo.name;
+
+                const footerSocial = document.getElementById('footer-social');
+                const links = [
+                    { url: `https://wa.me/${PhotographerInfo.whatsapp.replace(/[^0-9]/g, '')}`, icon: 'fab fa-whatsapp' },
+                    { url: `https://instagram.com/${PhotographerInfo.instagram}`, icon: 'fab fa-instagram' },
+                    { url: `https://facebook.com/${PhotographerInfo.facebook}`, icon: 'fab fa-facebook-f' },
+                    { url: `mailto:${PhotographerInfo.email}`, icon: 'fas fa-envelope' }
+                ];
+                footerSocial.innerHTML = links.map(l => `<a href="${l.url}" target="_blank" class="social-link"><i class="${l.icon}"></i></a>`).join('');
+            }
+
+            const urlParams = new URLSearchParams(window.location.search);
+            const pkgIdFromUrl = urlParams.get('id');
+            const pkg = Packages && pkgIdFromUrl ? Packages.find(p => p.id == pkgIdFromUrl) : null;
+
+            if (pkg) {
+                await orderPackage(pkg);
+                setYears(4);
+            } else {
+                document.getElementById('container').classList.add('hidden');
+                document.getElementById('no-package-state').classList.remove('hidden');
+            }
+
+            observeReveals(document);
+            hideLoader();
+        });
+    </script>
+</body>
+</html>

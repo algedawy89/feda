@@ -1,0 +1,28 @@
+[
+  {
+    "id": 29,
+    "name": "صورة",
+    "media_type": "image",
+    "category": [
+      "اطفال"
+    ],
+    "description": "",
+    "date": "2026-01-03",
+    "special": true,
+    "url": "/assets/images/1757030678936_dQaLjs0.jpeg",
+    "created_at": "2026-01-03 19:29:13.461189+00:00"
+  },
+  {
+    "id": 25,
+    "name": "صوره",
+    "media_type": "image",
+    "category": [
+      "اطفال"
+    ],
+    "description": "",
+    "date": "2026-01-03",
+    "special": true,
+    "url": "/assets/images/1757030674283_cZ0i0gr.jpeg",
+    "created_at": "2026-01-03 19:26:58.449375+00:00"
+  }
+]

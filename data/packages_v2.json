@@ -1,0 +1,187 @@
+[
+  {
+    "type": {
+      "key": "public",
+      "name": "عام",
+      "badgeColor": "green"
+    },
+    "order": 0,
+    "id": 14,
+    "title": "العرض الاول",
+    "price": 50000.0,
+    "currency": "ريال",
+    "badge": null,
+    "is_discount": false,
+    "discount_percent": 0,
+    "is_vip": false,
+    "is_popular": false,
+    "details": {
+      "time": "من 4:00 عصراً إلى 8:00 مساءً",
+      "location": "اليمن - اب"
+    },
+    "featuresGrid": {
+      "items": [
+        {
+          "title": "العرض",
+          "features": [
+            "تصوير فوتوغرافي بلا حدود",
+            "حضور مصورتان",
+            "بدون طباعه"
+          ]
+        }
+      ]
+    },
+    "booking": {
+      "title": null,
+      "items": []
+    },
+    "notes": {
+      "title": null,
+      "items": []
+    },
+    "footer": {
+      "text": null,
+      "social": {}
+    },
+    "logoIcon": null
+  },
+  {
+    "type": {
+      "key": "public",
+      "name": "عام",
+      "badgeColor": "green"
+    },
+    "order": 1,
+    "id": 15,
+    "title": "العرض الثاني",
+    "price": 70000.0,
+    "currency": "ريال",
+    "badge": null,
+    "is_discount": false,
+    "discount_percent": 0,
+    "is_vip": false,
+    "is_popular": false,
+    "details": {
+      "time": "من 4:00 عصراً إلى 8:00 مساءً",
+      "location": "اليمن  - اب"
+    },
+    "featuresGrid": {
+      "items": [
+        {
+          "title": "العرض",
+          "features": [
+            "طباعة 20 صورة",
+            "حضور مصورتان",
+            "مع الذاكرة"
+          ]
+        }
+      ]
+    },
+    "booking": {
+      "title": null,
+      "items": []
+    },
+    "notes": {
+      "title": null,
+      "items": []
+    },
+    "footer": {
+      "text": null,
+      "social": {}
+    },
+    "logoIcon": null
+  },
+  {
+    "type": {
+      "key": "public",
+      "name": "عام",
+      "badgeColor": "green"
+    },
+    "order": 2,
+    "id": 16,
+    "title": "العرض الفضي",
+    "price": 140000.0,
+    "currency": "ريال",
+    "badge": null,
+    "is_discount": false,
+    "discount_percent": 0,
+    "is_vip": false,
+    "is_popular": false,
+    "details": {
+      "time": "من 2:00 عصراً إلى 11:00 مساءً",
+      "location": "اليمن  - اب"
+    },
+    "featuresGrid": {
+      "items": [
+        {
+          "title": "العرض",
+          "features": [
+            "حضور مصورتان",
+            "عرض مونتاج تشويقي",
+            "طباعة البوم 40 صورة"
+          ]
+        }
+      ]
+    },
+    "booking": {
+      "title": null,
+      "items": []
+    },
+    "notes": {
+      "title": null,
+      "items": []
+    },
+    "footer": {
+      "text": null,
+      "social": {}
+    },
+    "logoIcon": null
+  },
+  {
+    "type": {
+      "key": "public",
+      "name": "عام",
+      "badgeColor": "green"
+    },
+    "order": 3,
+    "id": 17,
+    "title": "العرض الذهبي",
+    "price": 250000.0,
+    "currency": "ريال",
+    "badge": null,
+    "is_discount": false,
+    "discount_percent": 0,
+    "is_vip": true,
+    "is_popular": false,
+    "details": {
+      "time": "من 12:00 ظهرا إلى 9:00 مساءً",
+      "location": "اليمن - اب"
+    },
+    "featuresGrid": {
+      "items": [
+        {
+          "title": "العرض",
+          "features": [
+            "كادر نسائي متكامل",
+            "درون",
+            "2 شاشات",
+            "طباعة البوم 40 صورة"
+          ]
+        }
+      ]
+    },
+    "booking": {
+      "title": null,
+      "items": []
+    },
+    "notes": {
+      "title": null,
+      "items": []
+    },
+    "footer": {
+      "text": null,
+      "social": {}
+    },
+    "logoIcon": null
+  }
+]

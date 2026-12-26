@@ -1,0 +1,27 @@
+{
+  "name": "فداء خالد",
+  "phone": "967780096920",
+  "age": 26,
+  "address": "إب - اليمن",
+  "location": "اب",
+  "whatsapp": "967780096920",
+  "instagram": "fofo.5402",
+  "facebook": "profile.php?id=100089082755419",
+  "email": "fofo_5402@gmail.com",
+  "profile_pic": "/media/dist/profile/fofo.5402_14051005_020952512.jpg",
+  "description": "مصورة محترفة متخصصة في التصوير الفوتوغرافي والفيديو. خبرة تزيد عن 5 سنوات في تصوير المناسبات والبورتريه والمنتجات. أسعى دائماً لتقديم أفضل جودة وإبداع في كل عمل أقدمه.",
+  "payments_accounts": [
+    {
+      "id": 1,
+      "account_name": "فداء خالد",
+      "account_number": "300000000000",
+      "wallet_name": "كريمي"
+    },
+    {
+      "id": 2,
+      "account_name": "فداء خالد",
+      "account_number": "000000",
+      "wallet_name": "جيب"
+    }
+  ]
+}

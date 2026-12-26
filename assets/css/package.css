@@ -1,0 +1,220 @@
+:root {
+    --primary: #DABE7F;
+    --primary-dark: #805737;
+    --primary-light: #ECC58A;
+    --primary-ultra-light: rgba(218, 190, 127, 0.12);
+    --gold: #DABE7F;
+    --gold-light: #ECC58A;
+}
+
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 28px;
+}
+
+.package-card {
+    background: var(--bg-card);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+    position: relative;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease, border-color 0.35s ease;
+    border: 1px solid var(--border-subtle);
+}
+
+.package-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--border-strong);
+    box-shadow: 0 28px 60px -16px rgba(218, 190, 127, 0.25);
+}
+
+.package-card.vip-card {
+    border: 1.5px solid rgba(236, 197, 138, 0.65);
+    box-shadow: 0 24px 60px -16px rgba(218, 190, 127, 0.3);
+}
+
+.package-card.popular-card {
+    border-color: rgba(218, 190, 127, 0.55);
+}
+
+.card-header {
+    background: linear-gradient(145deg, #211810 0%, #3A2717 55%, #805737 100%);
+    padding: 28px 24px 22px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(236, 197, 138, 0.22);
+}
+
+.package-card.vip-card .card-header {
+    background: linear-gradient(135deg, #1E160D 0%, #634224 45%, #B88E4D 100%);
+}
+
+.card-header::before {
+    content: '';
+    position: absolute;
+    inset: -50%;
+    background: radial-gradient(circle at 30% 20%, rgba(236, 197, 138, 0.22) 0%, transparent 55%);
+    pointer-events: none;
+}
+
+.card-header .logo-watermark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 82px;
+    opacity: 0.08;
+    color: #ECC58A;
+    pointer-events: none;
+}
+
+.package-title {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: #FBF7F0;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.package-price {
+    position: relative;
+    z-index: 1;
+}
+
+.price-value {
+    font-size: 2.35rem;
+    font-weight: 800;
+    color: #ECC58A;
+    text-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+.price-currency {
+    font-size: 0.95rem;
+    color: rgba(251, 247, 240, 0.85);
+    margin-right: 4px;
+}
+
+.card-details {
+    margin-top: 14px;
+    background: rgba(9, 8, 7, 0.36);
+    border: 1px solid rgba(236, 197, 138, 0.22);
+    padding: 9px 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    border-radius: 12px;
+    position: relative;
+    z-index: 1;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #FBF7F0;
+    font-size: 0.84rem;
+}
+
+.detail-item i {
+    color: #ECC58A;
+    font-size: 0.9rem;
+}
+
+.card-body {
+    padding: 20px 22px;
+    position: relative;
+    z-index: 1;
+}
+
+.info-box {
+    background: var(--bg-surface);
+    border-radius: 14px;
+    padding: 12px 14px;
+    border: 1px solid var(--border-subtle);
+}
+
+.info-box-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    color: var(--accent-ink);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.info-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.info-box li {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    padding: 3px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.info-box li::before {
+    content: '◆';
+    color: #DABE7F;
+    font-size: 0.55rem;
+}
+
+.card-footer {
+    background: var(--bg-surface);
+    padding: 16px 20px;
+    border-top: 1px solid var(--border-subtle);
+    position: relative;
+    z-index: 1;
+}
+
+.discount-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: linear-gradient(135deg, #d9483b, #a8281c);
+    color: #ffffff;
+    padding: 5px 12px;
+    border-radius: 9999px;
+    font-weight: 700;
+    font-size: 0.78rem;
+    box-shadow: 0 6px 16px rgba(217, 72, 59, 0.35);
+    z-index: 5;
+}
+
+.popular-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: linear-gradient(135deg, #ECC58A, #DABE7F);
+    color: #1B130B;
+    padding: 5px 12px;
+    border-radius: 9999px;
+    font-weight: 800;
+    font-size: 0.76rem;
+    box-shadow: 0 6px 16px rgba(218, 190, 127, 0.4);
+    z-index: 5;
+}
+
+.badge-type {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1;
+}

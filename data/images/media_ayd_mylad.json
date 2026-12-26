@@ -1,0 +1,41 @@
+[
+  {
+    "id": 85,
+    "name": "fofo.5402_14051005_021133437",
+    "media_type": "image",
+    "category": [
+      "عيد ميلاد"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": false,
+    "url": "/assets/images/fofo.5402_14051005_021133437.jpg",
+    "created_at": "2026-12-25 23:45:12.354260+00:00"
+  },
+  {
+    "id": 84,
+    "name": "fofo.5402_14051005_021132964",
+    "media_type": "image",
+    "category": [
+      "عيد ميلاد"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": false,
+    "url": "/assets/images/fofo.5402_14051005_021132964.jpg",
+    "created_at": "2026-12-25 23:44:42.944268+00:00"
+  },
+  {
+    "id": 83,
+    "name": "fofo.5402_14051005_021147832",
+    "media_type": "image",
+    "category": [
+      "عيد ميلاد"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": false,
+    "url": "/assets/images/fofo.5402_14051005_021147832.jpg",
+    "created_at": "2026-12-25 23:44:27.763601+00:00"
+  }
+]

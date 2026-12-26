@@ -1,0 +1,80 @@
+[
+  {
+    "id": 98,
+    "name": "im",
+    "media_type": "image",
+    "category": [
+      "عام"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": true,
+    "url": "/assets/images/fofo.5402_14051005_021026248.jpg",
+    "created_at": "2026-12-25 23:58:09.666492+00:00"
+  },
+  {
+    "id": 97,
+    "name": "fofo.5402_14051005_021049042",
+    "media_type": "image",
+    "category": [
+      "عام"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": true,
+    "url": "/assets/images/fofo.5402_14051005_021049042.jpg",
+    "created_at": "2026-12-25 23:57:44.802624+00:00"
+  },
+  {
+    "id": 96,
+    "name": "fofo.5402_14051005_021109715",
+    "media_type": "image",
+    "category": [
+      "عام"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": true,
+    "url": "/assets/images/fofo.5402_14051005_021109715.jpg",
+    "created_at": "2026-12-25 23:57:23.304508+00:00"
+  },
+  {
+    "id": 95,
+    "name": "fofo.5402_14051005_020915377",
+    "media_type": "image",
+    "category": [
+      "عام"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": false,
+    "url": "/assets/images/fofo.5402_14051005_020915377.jpg",
+    "created_at": "2026-12-25 23:57:06.472448+00:00"
+  },
+  {
+    "id": 94,
+    "name": "fofo.5402_14051005_020913876",
+    "media_type": "image",
+    "category": [
+      "عام"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": false,
+    "url": "/assets/images/fofo.5402_14051005_020913876.jpg",
+    "created_at": "2026-12-25 23:56:55.485260+00:00"
+  },
+  {
+    "id": 93,
+    "name": "fofo.5402_14051005_020854953",
+    "media_type": "image",
+    "category": [
+      "عام"
+    ],
+    "description": "",
+    "date": "2026-12-25",
+    "special": false,
+    "url": "/assets/images/fofo.5402_14051005_020854953.jpg",
+    "created_at": "2026-12-25 23:56:46.811870+00:00"
+  }
+]
